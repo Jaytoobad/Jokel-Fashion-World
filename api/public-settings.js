@@ -1,4 +1,4 @@
-import { sql } from '../admin/_auth.js';
+import { sql } from './admin/_auth.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {
