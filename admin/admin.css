@@ -323,7 +323,7 @@ tr td:first-child{font-family:var(--serif);font-weight:500}
 }
 .detail-grid dt{color:var(--mut);font-size:.88rem}
 .detail-grid dd{margin:0;color:var(--ink)}
-.detail-grid select,.detail-grid textarea,.detail-grid input[type="checkbox"]{font:inherit;width:100%}
+.detail-grid select,.detail-grid textarea,.detail-grid input[type="checkbox"]{font:inherit;width:auto}
 .detail-grid textarea{
   background:var(--bg2);border:1px solid var(--line);color:var(--ink);
   padding:10px;border-radius:8px;min-height:90px;resize:vertical;width:100%;

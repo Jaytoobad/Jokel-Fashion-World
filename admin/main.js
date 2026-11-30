@@ -901,7 +901,7 @@ async function bulkAction(tableKey, action) {
     } else if (tableKey === 'content') {
       // content bulk publish/unpublish handled per-item below
       for (const id of ids) {
-        const item = contentCache.find(c => c.id === id);
+        const item = contentCache.find(c => String(c.id) === id);
         if (!item) continue;
         const newPublished = action === 'publish';
         await apiFetch('/api/admin/content/' + currentContentTable + '/' + id, {
@@ -1104,7 +1104,7 @@ async function editSetting(key, currentValue) {
     </div>
   `;
   dialog.showModal();
-  $('#user-dialog .dialog-close').onclick = () => dialog.close();
+  $('#settings-dialog .dialog-close').onclick = () => dialog.close();
 
   $('#setting-delete').onclick = async () => {
     const ok = await confirmDialog('Delete setting', 'Delete setting ' + escapeHtml(key) + '?', 'Delete', 'Cancel', 'Delete');

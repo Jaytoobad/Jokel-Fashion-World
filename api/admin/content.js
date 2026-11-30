@@ -75,7 +75,7 @@ export default async function handler(req, res) {
       return res.status(200).json({ items: result.rows || result });
     }
 
-if (req.method === 'POST') {
+    if (req.method === 'POST') {
       const body = req.body || {};
       const values = fields.map(f => coerce(f, body[f]));
       const placeholders = fields.map((_, i) => `$${i + 1}`).join(', ');
